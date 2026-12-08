@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:D4AF37&height=160&section=header&text=MUCHINEKO&fontSize=56&fontColor=F5E9C8&animation=fadeIn&fontAlignY=38&desc=An%20endless%20rooftop%20runner%20with%20a%20chubby%20cat&descAlignY=62&descSize=16" width="100%" />
 
-<a href="https://muchineko.vercel.app">
+<a href="https://muchineko-zeta.vercel.app">
   <img src="https://img.shields.io/badge/-PLAY%20NOW-E6C35C?style=for-the-badge&logo=vercel&logoColor=D4AF37&labelColor=0a0a0a" alt="Play now" />
 </a>
 <img src="https://img.shields.io/badge/-HTML5-E6C35C?style=for-the-badge&logo=html5&logoColor=D4AF37&labelColor=0a0a0a" />
@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<a href="https://muchineko.vercel.app">
+<a href="https://muchineko-zeta.vercel.app">
   <img src="./preview.jpg" alt="Muchineko gameplay" width="85%" />
 </a>
 
@@ -45,7 +45,7 @@ The whole game ships as a single static page. No install, no build step and no s
 
 ## ◆ Play
 
-**Online.** Play the [live version](https://muchineko.vercel.app), hosted on Vercel.
+**Online.** Play the [live version](https://muchineko-zeta.vercel.app), hosted on Vercel.
 
 **Locally.** Clone the repository and open `index.html` in any modern browser.
 
